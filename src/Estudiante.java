@@ -89,7 +89,7 @@ public class Estudiante {
 
     public String estaAprovado(double notaMinima){
         double promedio = calcularPromedio();
-        if (promedio>=3.0){
+        if (promedio>=notaMinima){
             return "Estudiante aprovado";
         }else{;
             return "estudiante reprovado";
